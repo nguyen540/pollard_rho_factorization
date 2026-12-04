@@ -1,6 +1,6 @@
 {
   "name": "pollard-rho-factorization",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "Uses Miller-Rabin and Pollard's rho to split big integers into prime factors.",
   "type": "module",
   "main": "src/index.js",
